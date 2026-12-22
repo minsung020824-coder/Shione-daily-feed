@@ -1,13 +1,12 @@
 {
-  "updatedAt": "2026-12-22T16:43:00+09:00",
-  "updatedLabel": "2026. 12. 22. 16:43 (KST) 0원 실시간 업데이트 성공!",
-  "updatedLabelEn": "Dec 22, 2026 · 16:43 KST (0-credit live update)",
+  "updatedAt": "2026-12-22T16:48:00+09:00",
+  "updatedLabel": "2026. 12. 22. 16:48 (KST) 0원 자동 업데이트 완료!",
+  "updatedLabelEn": "Dec 22, 2026 · 16:48 KST (0-credit auto update)",
   "dailyQuote": {
-    "text": "훌륭한 일을 하는 유일한 방법은 당신이 하는 일을 사랑하는 것이다.",
-    "textEn": "The only way to do great work is to love what you do.",
-    "author": "스티브 잡스",
-    "authorEn": "Steve Jobs",
-    "source": "Stanford Commencement (2005)"
+    "text": "성공은 최종적인 것이 아니고, 실패는 치명적인 것이 아니다. 중요한 것은 계속해 나가는 용기다.",
+    "textEn": "Success is not final, failure is not fatal: it is the courage to continue that counts.",
+    "author": "윈스턴 처칠",
+    "authorEn": "Winston Churchill"
   },
   "dailyWorkout": [
     {
