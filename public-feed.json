@@ -1,12 +1,13 @@
 {
-  "updatedAt": "2026-12-22T13:18:00+09:00",
-  "updatedLabel": "2026. 12. 22. 13:18 (KST) 업데이트",
-  "updatedLabelEn": "Updated Dec 22, 2026 13:18 (KST)",
+  "updatedAt": "2026-12-22T16:40:00+09:00",
+  "updatedLabel": "2026. 12. 22. 16:40 (KST) 실시간 테스트 업데이트",
+  "updatedLabelEn": "Dec 22, 2026 · 16:40 KST live test update",
   "dailyQuote": {
-    "text": "말보다 잘 해낸 일이 낫다.",
-    "textEn": "Well done is better than well said.",
-    "author": "벤저민 프랭클린",
-    "authorEn": "Benjamin Franklin"
+    "text": "시작이 반이다.",
+    "textEn": "Well begun is half done.",
+    "author": "아리스토텔레스",
+    "authorEn": "Aristotle",
+    "source": "Politics (정치학)"
   },
   "dailyWorkout": [
     {
