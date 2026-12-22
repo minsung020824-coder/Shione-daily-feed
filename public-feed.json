@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-22T16:52:00+09:00",
-  "updatedLabel": "2026. 12. 22. 16:52 (KST) 최신 뉴스·바우처 갱신",
-  "updatedLabelEn": "Dec 22, 2026 · 16:52 KST fresh vouchers & news",
+  "updatedAt": "2026-12-22T16:56:00+09:00",
+  "updatedLabel": "2026. 12. 22. 16:56 (KST) 증시·정치·뉴스·바우처 통합 갱신",
+  "updatedLabelEn": "Dec 22, 2026 · 16:56 KST market, politics, news & vouchers",
   "dailyQuote": {
     "text": "성공은 최종적인 것이 아니고, 실패는 치명적인 것이 아니다. 중요한 것은 계속해 나가는 용기다.",
     "textEn": "Success is not final, failure is not fatal: it is the courage to continue that counts.",
@@ -193,6 +193,116 @@
       "summary": "꼭 멤버십 무료반품 적용, 이마트 와우샵 초저가 상품까지 스타배송 확대.",
       "summaryEn": "Free returns for members; Star Delivery expanded to Emart Wowshop value items.",
       "url": "https://newsroom.stockplus.com/news/16690336"
+    }
+  ],
+  "marketBrief": {
+    "updatedLabel": "2026. 12. 22. 장마감 (미국 12/21 종가)",
+    "updatedLabelEn": "Dec 22, 2026 close (US Dec 21 close)",
+    "summary": "美 대중 반도체 수출통제법 통과 우려로 코스피(-2.21%)·코스닥(-1.97%) 하락, 원/달러 환율 1,339.3원 상승 마감. 간밤 뉴욕증시는 AI 반등에 4거래일 연속 상승.",
+    "summaryEn": "KOSPI (-2.21%) and KOSDAQ (-1.97%) fell on US China-chip export-control concerns; USD/KRW rose to 1,339.3. US indices gained for a 4th straight session.",
+    "items": [
+      {
+        "symbol": "KOSPI",
+        "label": "코스피",
+        "labelEn": "KOSPI",
+        "value": "5,173.41",
+        "change": "-116.93 (-2.21%)",
+        "dir": "down",
+        "asOf": "12/22 마감"
+      },
+      {
+        "symbol": "KOSDAQ",
+        "label": "코스닥",
+        "labelEn": "KOSDAQ",
+        "value": "744.27",
+        "change": "-14.92 (-1.97%)",
+        "dir": "down",
+        "asOf": "12/22 마감"
+      },
+      {
+        "symbol": "SPX",
+        "label": "S&P 500",
+        "labelEn": "S&P 500",
+        "value": "7,349.16",
+        "change": "+47.83 (+0.66%)",
+        "dir": "up",
+        "asOf": "12/21 마감"
+      },
+      {
+        "symbol": "IXIC",
+        "label": "나스닥",
+        "labelEn": "NASDAQ",
+        "value": "25,017.28",
+        "change": "+129.10 (+0.52%)",
+        "dir": "up",
+        "asOf": "12/21 마감"
+      },
+      {
+        "symbol": "USDKRW",
+        "label": "원/달러",
+        "labelEn": "USD/KRW",
+        "value": "1,339.3원",
+        "change": "+6.9원 (+0.52%)",
+        "dir": "up",
+        "asOf": "12/22 15:30"
+      }
+    ]
+  },
+  "politicsNews": [
+    {
+      "title": "국회·조희대 대법원장 측, 오늘 헌재에 입증계획·증거목록 제출",
+      "titleEn": "National Assembly & Chief Justice side submit evidence lists to Constitutional Court",
+      "outlet": "연합뉴스",
+      "outletEn": "Yonhap News",
+      "date": "2026-12-22",
+      "metaEn": "Yonhap News · 2026-12-22",
+      "summary": "연합뉴스에 따르면 29일 첫 변론준비기일을 앞두고 양측이 증거목록을 제출하며, 대학가 학생총회와 여야 공방이 이어지고 있다.",
+      "summaryEn": "Per Yonhap News, both sides file evidence plans ahead of the Dec 29 preparatory hearing amid campus votes and partisan debate.",
+      "url": "https://www.yna.co.kr/view/MYH20261222007000038"
+    },
+    {
+      "title": "조희대 탄핵·한준호 임명 후 첫 본회의…여야 공방 속 필리버스터 돌입",
+      "titleEn": "First plenary session after impeachment & appointment opens with filibuster",
+      "outlet": "연합뉴스",
+      "outletEn": "Yonhap News",
+      "date": "2026-12-22",
+      "metaEn": "Yonhap News · 2026-12-22",
+      "summary": "연합뉴스 보도에 따르면 22일 본회의에서 국민의힘의 사과 요구·야유와 민주당의 맞대응이 이어진 뒤 정점식 원내대표가 필리버스터 첫 주자로 나섰다.",
+      "summaryEn": "Per Yonhap News, disputes over apologies opened the Dec 22 session before floor leader Jeong began a filibuster.",
+      "url": "https://www.yna.co.kr/view/AKR20261222132200001"
+    },
+    {
+      "title": "원내 보수 야권 연대 시도…국민의힘·개혁신당 공동 기자회견",
+      "titleEn": "Opposition PPP & Reform Party hold joint press conference at Blue House",
+      "outlet": "KBS 뉴스",
+      "outletEn": "KBS News",
+      "date": "2026-12-22",
+      "metaEn": "KBS News · 2026-12-22",
+      "summary": "KBS 뉴스에 따르면 국민의힘·개혁신당은 청와대 앞에서 대법원장 탄핵 입장 표명을 요구했으며, 당내 통합 방식엔 이견이 남아 있다.",
+      "summaryEn": "Per KBS News, PPP and Reform Party urged the president to state his stance on impeachment while internal debate over unity continues.",
+      "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8744788"
+    },
+    {
+      "title": "정부, 제54회 국무회의…내년 3대 민생 프로젝트에 50조 원 투입 방침",
+      "titleEn": "Cabinet meeting outlines KRW 50T for three livelihood projects next year",
+      "outlet": "연합뉴스",
+      "outletEn": "Yonhap News",
+      "date": "2026-12-22",
+      "metaEn": "Yonhap News · 2026-12-22",
+      "summary": "연합뉴스에 따르면 국무회의에서 일자리·서민금융·주거 등 3대 민생 프로젝트 집중 투입 방침이 제시됐다.",
+      "summaryEn": "Per Yonhap News, the cabinet emphasized jobs, inclusive finance and housing under a KRW 50T 2027 plan.",
+      "url": "https://www.yna.co.kr/view/MYH20261222007000038"
+    },
+    {
+      "title": "12월 22일 정치·국회 주요 일정 및 법안·협의체 동향",
+      "titleEn": "Dec 22 political & National Assembly briefing roundup",
+      "outlet": "뉴시스",
+      "outletEn": "Newsis",
+      "date": "2026-12-22",
+      "metaEn": "Newsis · 2026-12-22",
+      "summary": "뉴시스 일정 보도에 따르면 국무회의·중소기업인 경청간담회·규제합리화위원회와 여야 주요 회의·토론회가 진행됐다.",
+      "summaryEn": "Per Newsis, the schedule included the cabinet meeting, SME roundtable, regulatory committee and party caucus sessions.",
+      "url": "https://www.newsis.com/view/NISX20261221_0003918333"
     }
   ]
 }
