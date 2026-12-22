@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-12-22T16:40:00+09:00",
-  "updatedLabel": "2026. 12. 22. 16:40 (KST) 실시간 테스트 업데이트",
-  "updatedLabelEn": "Dec 22, 2026 · 16:40 KST live test update",
+  "updatedAt": "2026-12-22T16:43:00+09:00",
+  "updatedLabel": "2026. 12. 22. 16:43 (KST) 0원 실시간 업데이트 성공!",
+  "updatedLabelEn": "Dec 22, 2026 · 16:43 KST (0-credit live update)",
   "dailyQuote": {
-    "text": "시작이 반이다.",
-    "textEn": "Well begun is half done.",
-    "author": "아리스토텔레스",
-    "authorEn": "Aristotle",
-    "source": "Politics (정치학)"
+    "text": "훌륭한 일을 하는 유일한 방법은 당신이 하는 일을 사랑하는 것이다.",
+    "textEn": "The only way to do great work is to love what you do.",
+    "author": "스티브 잡스",
+    "authorEn": "Steve Jobs",
+    "source": "Stanford Commencement (2005)"
   },
   "dailyWorkout": [
     {
