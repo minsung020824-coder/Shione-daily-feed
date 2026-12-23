@@ -198,8 +198,8 @@
   "marketBrief": {
     "updatedLabel": "2026. 12. 23. 09:00 장초반 (미국 12/22 종가 · 환율 12/22 마감)",
     "updatedLabelEn": "Dec 23, 2026 09:00 KST early trade (US Dec 22 close · FX Dec 22 close)",
-    "summary": "간밤 미국 증시는 대중 반도체 수출통제 강화 여파로 하락 마감(S&P500 -0.42%, 나스닥 -1.08%)했으나, 오늘 국내 증시는 장 초반 소폭 반등 출발(코스피 +0.49%, 코스닥 +0.10%). 원/달러 환율 1,339.3원(12/22 서울외환시장 기준).",
-    "summaryEn": "US stocks closed lower overnight on tighter China chip export controls (S&P 500 -0.42%, NASDAQ -1.08%), while Korean equities opened slightly higher (KOSPI +0.49%, KOSDAQ +0.10%). USD/KRW closed at 1,339.3 on Dec 22.",
+    "summary": "간밤 미국 증시는 대중 반도체 수출통제 강화 여파로 하락 마감(S&P500 -0.42%, 나스닥 -1.08%)했으나, 오늘 국내 증시는 장 초반 소폭 반등 출발(코스피 +0.49%, 코스닥 +0.10%). 원/달러 환율 1,339.3원 · KRX 금(1g) 155,900원(-1.03%) · 국제 금 $3,607.30/oz(12/22 마감).",
+    "summaryEn": "US stocks closed lower overnight on tighter China chip export controls (S&P 500 -0.42%, NASDAQ -1.08%), while Korean equities opened slightly higher (KOSPI +0.49%, KOSDAQ +0.10%). USD/KRW 1,339.3 · KRX Gold 1g KRW 155,900 (-1.03%) · COMEX Gold $3,607.30/oz (Dec 22 close).",
     "items": [
       {
         "symbol": "KOSPI",
@@ -244,6 +244,24 @@
         "value": "1,339.3원",
         "change": "+6.9원 (+0.52%)",
         "dir": "up",
+        "asOf": "12/22 마감"
+      },
+      {
+        "symbol": "KRXGOLD",
+        "label": "금 (KRX 1g)",
+        "labelEn": "Gold (KRX 1g)",
+        "value": "155,900원",
+        "change": "-1,620원 (-1.03%)",
+        "dir": "down",
+        "asOf": "12/22 마감"
+      },
+      {
+        "symbol": "XAUUSD",
+        "label": "국제 금 (oz)",
+        "labelEn": "Gold (COMEX)",
+        "value": "$3,607.30",
+        "change": "-0.8%",
+        "dir": "down",
         "asOf": "12/22 마감"
       }
     ]
