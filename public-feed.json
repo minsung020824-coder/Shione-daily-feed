@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-12-23T09:05:00+09:00",
-  "updatedLabel": "2026. 12. 23. 09:05 (KST) 명언·N배송·증시·정치·바우처 갱신",
-  "updatedLabelEn": "Dec 23, 2026 · 09:05 KST quote, N-Delivery, market, politics & vouchers",
+  "updatedAt": "2026-12-24T09:05:00+09:00",
+  "updatedLabel": "2026. 12. 24. 09:05 (KST) 명언·N배송·증시·금값·정치·바우처 갱신",
+  "updatedLabelEn": "Dec 24, 2026 · 09:05 KST quote, N-Delivery, market, gold, politics & vouchers",
   "dailyQuote": {
-    "text": "미래를 예측하는 가장 좋은 방법은 미래를 창조하는 것이다.",
-    "textEn": "The best way to predict the future is to create it.",
-    "author": "피터 드러커",
-    "authorEn": "Peter Drucker"
+    "text": "혼자서는 조금밖에 할 수 없지만, 함께라면 훨씬 많은 것을 할 수 있다.",
+    "textEn": "Alone we can do so little; together we can do so much.",
+    "author": "헬렌 켈러",
+    "authorEn": "Helen Keller"
   },
   "dailyWorkout": [
     {
@@ -47,9 +47,9 @@
       "org": "산업통상부 · KOTRA",
       "orgEn": "MOTIR · KOTRA",
       "date": "2026-12-21",
-      "deadline": "마감: 2027-01-08 18:00 (D-16)",
-      "deadlineEn": "Deadline: 2027-01-08 18:00 (D-16)",
-      "metaEn": "MOTIR · KOTRA · Deadline: 2027-01-08 18:00 (D-16)",
+      "deadline": "마감: 2027-01-08 18:00 (D-15)",
+      "deadlineEn": "Deadline: 2027-01-08 18:00 (D-15)",
+      "metaEn": "MOTIR · KOTRA · Deadline: 2027-01-08 18:00 (D-15)",
       "summary": "4대 전략산업(서비스·디지털 포함) 기업당 최대 2억 원 지원(선정기간 50일→30일 단축).",
       "summaryEn": "Up to KRW 200M per SME across 4 strategic industries (incl. services & digital); selection cut from 50 to 30 days.",
       "url": "https://www.exportvoucher.com/portal/board/boardView?active_menu_cd=EZ005004000&bbs_id=1&end_date=&ntt_id=13260&pageNo=1&pageUnit=10&search_text=&search_type=SJ&start_date="
@@ -60,9 +60,9 @@
       "org": "산업통상부 · KOTRA",
       "orgEn": "MOTIR · KOTRA",
       "date": "2026-12-21",
-      "deadline": "마감: 2027-01-08 18:00 (D-16)",
-      "deadlineEn": "Deadline: 2027-01-08 18:00 (D-16)",
-      "metaEn": "MOTIR · KOTRA · Deadline: 2027-01-08 18:00 (D-16)",
+      "deadline": "마감: 2027-01-08 18:00 (D-15)",
+      "deadlineEn": "Deadline: 2027-01-08 18:00 (D-15)",
+      "metaEn": "MOTIR · KOTRA · Deadline: 2027-01-08 18:00 (D-15)",
       "summary": "미국 관세·EU/영국 통상규제 대응 긴급 지원 — 기업당 최대 1.5억 원, 패스트트랙 선정(1/15 발표).",
       "summaryEn": "Emergency support for US tariff / EU-UK trade barriers — up to KRW 150M per company, fast-track selection (Jan 15).",
       "url": "https://www.exportvoucher.com/portal/board/boardView?bbs_id=1&ntt_id=13261"
@@ -73,9 +73,9 @@
       "org": "기업마당 · 산업통상부",
       "orgEn": "Bizinfo · MOTIR",
       "date": "2026-12-21",
-      "deadline": "2026-12-21 ~ 2027-01-08",
-      "deadlineEn": "2026-12-21 ~ 2027-01-08",
-      "metaEn": "Bizinfo · MOTIR · 2026-12-21 ~ 2027-01-08",
+      "deadline": "2026-12-21 ~ 2027-01-08 (D-15)",
+      "deadlineEn": "2026-12-21 ~ 2027-01-08 (D-15)",
+      "metaEn": "Bizinfo · MOTIR · 2026-12-21 ~ 2027-01-08 (D-15)",
       "summary": "공고문 PDF/HWPX 첨부 · 통합안내센터 02-6004-8400 · NICE 원클릭 02-3771-1050.",
       "summaryEn": "Official PDF/HWPX guidelines attached · Call center 02-6004-8400 · NICE One-Click 02-3771-1050.",
       "url": "https://bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?cat=&condition=&condition1=&cpage=&hashCode=&keyword=&orderGb=&pblancId=PBLN_000000000128485&preKeywords=&rows=15"
@@ -105,6 +105,17 @@
       "url": "https://www.mt.co.kr/industry/2026/12/22/2026122209323721682"
     },
     {
+      "title": "\"홈쇼핑에 드론 384대 뜬다\"…GS샵, AI 넘어 AR로 방송 혁신",
+      "titleEn": "GS Shop scales AR live broadcasts with 384 virtual drones for holidays",
+      "outlet": "이데일리",
+      "outletEn": "Edaily",
+      "date": "2026-12-22",
+      "metaEn": "Edaily · 2026-12-22",
+      "summary": "24~25일 연말 패션 특집에 AR 2층 성채·가상 드론쇼 편성, 내년 '3D·AR 자산 도서관' 구축 예고.",
+      "summaryEn": "Holiday fashion specials (Dec 24–25) feature AR castle & virtual drone show; '3D/AR asset library' planned for 2027.",
+      "url": "https://www.edaily.co.kr/News/Read?newsId=02751926645681144"
+    },
+    {
       "title": "심야 쇼핑방송도 AI 쇼호스트…제작비 59% 낮추고 거래액 1.6배",
       "titleEn": "AI hosts take late-night shopping shows: 59% lower cost, 1.6x GMV",
       "outlet": "플래텀",
@@ -116,29 +127,40 @@
       "url": "https://platum.kr/archives/301829"
     },
     {
-      "title": "GS샵, 자체 개발 AI로 AR 방송 확대…입체감·생동감 살린 연출",
-      "titleEn": "GS Shop scales AR live broadcasts with in-house conversational AI",
-      "outlet": "디지털타임스",
-      "outletEn": "Digital Times",
-      "date": "2026-12-22",
-      "metaEn": "Digital Times · 2026-12-22",
-      "summary": "평균 20일 걸리던 AR 무대 제작 10일로 단축, 24~25일 연말 패션 특집 AR 편성.",
-      "summaryEn": "AR stage build time cut from 20 to 10 days ahead of Dec 24–25 holiday fashion specials.",
-      "url": "https://www.dt.co.kr/article/12101888"
-    },
-    {
-      "title": "홈쇼핑, 실물 세트 걷어내고 AI 가상 무대로",
-      "titleEn": "Home shopping swaps physical sets for AI virtual stages",
-      "outlet": "포쓰저널",
-      "outletEn": "4th Journal",
-      "date": "2026-12-22",
-      "metaEn": "4th Journal · 2026-12-22",
-      "summary": "롯데·CJ·현대·홈앤쇼핑까지 XR·무인 송출·이동식 버추얼 프로덕션 도입 가속.",
-      "summaryEn": "Lotte, CJ, Hyundai & Home&Shopping accelerate XR, unmanned streams & portable VP stages.",
-      "url": "https://www.4th.kr/news/articleView.html?idxno=2124646"
+      "title": "임성근 셰프인 줄 알았는데…홈쇼핑 방송 중 '놀라운 사실'",
+      "titleEn": "AI clones real chef voice & gestures on Korean TV home shopping",
+      "outlet": "한국경제",
+      "outletEn": "Korea Economic Daily",
+      "date": "2026-12-18",
+      "metaEn": "Korea Economic Daily · 2026-12-18",
+      "summary": "KT알파 보이스 클로닝·NS홈쇼핑 제작 인력 14명→3명 축소, AI 상품 정보 신뢰성 가이드라인 부상.",
+      "summaryEn": "KT Alpha uses voice cloning; NS cuts crew from 14 to 3; accuracy guidelines gain importance.",
+      "url": "https://www.hankyung.com/article/202612177385i"
     }
   ],
   "logisticsNews": [
+    {
+      "title": "자체망 키운 쿠팡, 연대 넓힌 네이버…배송·물류판 두 가지 해법",
+      "titleEn": "Coupang's in-house network vs. Naver's open NFA alliance",
+      "outlet": "동아일보",
+      "outletEn": "Dong-A Ilbo",
+      "date": "2026-12-23",
+      "metaEn": "Dong-A Ilbo · 2026-12-23",
+      "summary": "네이버로직스가 2030년 메가센터 10여 곳·전산을 구축하고 NFA 파트너가 보관·출고 실무를 맡는 분업 모델 분석(3년간 NFA 물동량 40%↑).",
+      "summaryEn": "Analysis of Naver Logix's 10+ mega-centers & IT backbone paired with NFA partners handling operations (NFA volume up 40% in 3 years).",
+      "url": "https://www.donga.com/news/Economy/article/all/20261223/135253456/1"
+    },
+    {
+      "title": "일상 혜택에 AI, 물류까지 더해…네이버·쿠팡 이커머스 경쟁 새 국면",
+      "titleEn": "Naver adds AI & KRW 1T logistics to membership ecosystem in Coupang race",
+      "outlet": "동아일보",
+      "outletEn": "Dong-A Ilbo",
+      "date": "2026-12-23",
+      "metaEn": "Dong-A Ilbo · 2026-12-23",
+      "summary": "내년 서울·수도권 새벽배송 마감 21시→자정, 오늘배송 11시→정오 연장 및 WMS·디지털트윈 직접 개발.",
+      "summaryEn": "Midnight dawn-delivery & noon today-delivery cutoffs in 2027, plus in-house WMS & digital-twin automation.",
+      "url": "https://www.donga.com/news/Economy/article/all/20261222/135249430/1"
+    },
     {
       "title": "네이버가 물류에 1조 쏟는데…CJ대한통운도 연 7000억 규모 투자 승부수",
       "titleEn": "As Naver invests KRW 1T in logistics, CJ Logistics pledges KRW 700B/year",
@@ -149,17 +171,6 @@
       "summary": "네이버로직스 대형 센터 10여 곳·NFA 분업 구조 속, CJ대한통운도 3년간 연 5,000억~7,000억 투자 선언.",
       "summaryEn": "Amid Naver Logix's 10+ mega-centers and NFA partnership model, CJ commits KRW 500–700B annually over 3 years.",
       "url": "https://www.techm.kr/news/articleView.html?idxno=158601"
-    },
-    {
-      "title": "새벽배송 포기 못해…네이버, 자정 주문 마감·오프라인 적립으로 반격",
-      "titleEn": "Naver counters Coupang with midnight dawn-delivery cutoff & offline points",
-      "outlet": "한국경제",
-      "outletEn": "The Korea Economic Daily",
-      "date": "2026-12-22",
-      "metaEn": "Korea Economic Daily · 2026-12-22",
-      "summary": "내년 말 서울 전역 자정 마감 새벽배송 + 디지털트윈·로보틱스 물류 자동화 검토.",
-      "summaryEn": "Seoul-wide midnight cutoff by late 2027 plus digital-twin & robotics warehouse automation.",
-      "url": "https://www.hankyung.com/article/202612212290g"
     },
     {
       "title": "[단독] 네이버, 내년 5월 'N배송 2.0' 출격…쿠팡 로켓배송에 맞불",
@@ -182,154 +193,149 @@
       "summary": "롯데글로벌로지스 성탄절·신정 집화/배송 진행, CJ 매일오네 일요일 물량 67%↑.",
       "summaryEn": "Lotte runs Christmas/New Year delivery; CJ Sunday volume up 67% on 7-day service.",
       "url": "https://www.fnnews.com/news/202612220610189556"
-    },
-    {
-      "title": "쿠팡 독주에 반격 나선 이커머스…물류 경쟁력 확보 사활",
-      "titleEn": "E-commerce rivals fight back against Coupang with logistics alliances",
-      "outlet": "메트로신문",
-      "outletEn": "Metro Seoul",
-      "date": "2026-12-20",
-      "metaEn": "Metro Seoul · 2026-12-20",
-      "summary": "네이버 1조 투자·에이블리 오늘도착(구매전환율 +72%)·지그재그 당일배송 30배 성장.",
-      "summaryEn": "Naver KRW 1T plan; Ably conversion +72% on guaranteed delivery; Zigzag same-day 30x.",
-      "url": "https://www.metroseoul.co.kr/article/20261220500185"
     }
   ],
   "marketBrief": {
-    "updatedLabel": "2026. 12. 23. 09:00 장초반 (미국 12/22 종가 · 환율 12/22 마감)",
-    "updatedLabelEn": "Dec 23, 2026 09:00 KST early trade (US Dec 22 close · FX Dec 22 close)",
-    "summary": "간밤 미국 증시는 대중 반도체 수출통제 강화 여파로 하락 마감(S&P500 -0.42%, 나스닥 -1.08%)했으나, 오늘 국내 증시는 장 초반 소폭 반등 출발(코스피 +0.49%, 코스닥 +0.10%). 원/달러 1,339.3원 · KRX 금 1g 155,900원 / 1돈 584,625원(-1.03%) · 국제 금 $3,607.30/oz(12/22 마감).",
-    "summaryEn": "US stocks closed lower overnight on tighter China chip export controls (S&P 500 -0.42%, NASDAQ -1.08%), while Korean equities opened slightly higher (KOSPI +0.49%, KOSDAQ +0.10%). USD/KRW 1,339.3 · KRX Gold 1g KRW 155,900 / 1 don (3.75g) KRW 584,625 (-1.03%) · COMEX Gold $3,607.30/oz (Dec 22 close).",
+    "updatedLabel": "2026. 12. 24. (12/23 수 마감 기준 · 국내/미국/환율/금)",
+    "updatedLabelEn": "Dec 24, 2026 (Dec 23 close · KR/US/FX/Gold)",
+    "summary": "코스피는 미래대응기금 유입·기관 9,596억 순매수로 5,223.44(+0.97%) 반등 마감했고 코스닥은 -0.50% 소폭 하락. 간밤 뉴욕 3대 지수는 일제히 반등(S&P500 +0.40%, 나스닥 +0.05%). 원/달러 1,338.9원(-0.4원) · KRX 금 1g 155,750원 / 1돈 584,063원(-0.10%, 낙폭 축소) · 국제 금 $3,618.60/oz(+0.31%) 반등.",
+    "summaryEn": "KOSPI rebounded to 5,223.44 (+0.97%) on KRW 959.6B institutional buying while KOSDAQ eased -0.50%. US indices edged higher overnight (S&P 500 +0.40%, NASDAQ +0.05%). USD/KRW 1,338.9 (-0.4) · KRX Gold 1g KRW 155,750 / 1 don KRW 584,063 (-0.10%) · COMEX Gold $3,618.60/oz (+0.31%).",
+    "aiView": {
+      "label": "관망 · 분할 접근 (참고용)",
+      "labelEn": "Wait & DCA (Reference Only)",
+      "summary": "투자 권유 아님: KRX 금은 5거래일 연속 하락 폭이 크게 줄고(-1.03%→-0.10%) COMEX 금이 반등해 단기 저점 확인 구간. 증시는 기관 매수로 5,200선을 회복했지만 필라델피아 반도체(SOX -2.91%) 변동성이 커 분할 접근이 무난합니다.",
+      "summaryEn": "Not financial advice: Gold's 5-day slide slowed sharply (-1.03% to -0.10%) as COMEX rebounded. KOSPI reclaimed 5,200 on institutional buying, though chip volatility (SOX -2.91%) favors staggered entries."
+    },
     "items": [
       {
         "symbol": "KOSPI",
         "label": "코스피",
         "labelEn": "KOSPI",
-        "value": "5,198.95",
-        "change": "+25.54 (+0.49%)",
+        "value": "5,223.44",
+        "change": "+50.03 (+0.97%)",
         "dir": "up",
-        "asOf": "12/23 09:00"
+        "asOf": "12/23 마감"
       },
       {
         "symbol": "KOSDAQ",
         "label": "코스닥",
         "labelEn": "KOSDAQ",
-        "value": "744.99",
-        "change": "+0.72 (+0.10%)",
-        "dir": "up",
-        "asOf": "12/23 09:00"
+        "value": "740.53",
+        "change": "-3.74 (-0.50%)",
+        "dir": "down",
+        "asOf": "12/23 마감"
       },
       {
         "symbol": "SPX",
         "label": "S&P 500",
         "labelEn": "S&P 500",
-        "value": "7,318.07",
-        "change": "-31.09 (-0.42%)",
-        "dir": "down",
-        "asOf": "12/22 마감"
+        "value": "7,378.44",
+        "change": "+0.40%",
+        "dir": "up",
+        "asOf": "12/23 마감"
       },
       {
         "symbol": "IXIC",
         "label": "나스닥",
         "labelEn": "NASDAQ",
-        "value": "24,745.98",
-        "change": "-271.30 (-1.08%)",
-        "dir": "down",
-        "asOf": "12/22 마감"
+        "value": "25,028.96",
+        "change": "+0.05%",
+        "dir": "up",
+        "asOf": "12/23 마감"
       },
       {
         "symbol": "USDKRW",
         "label": "원/달러",
         "labelEn": "USD/KRW",
-        "value": "1,339.3원",
-        "change": "+6.9원 (+0.52%)",
-        "dir": "up",
-        "asOf": "12/22 마감"
+        "value": "1,338.9원",
+        "change": "-0.4원 (-0.03%)",
+        "dir": "down",
+        "asOf": "12/23 15:30"
       },
       {
         "symbol": "KRXGOLD",
         "label": "금 (KRX 1g)",
         "labelEn": "Gold (KRX 1g)",
-        "value": "155,900원",
-        "change": "-1,620원 (-1.03%)",
+        "value": "155,750원",
+        "change": "-150원 (-0.10%)",
         "dir": "down",
-        "asOf": "12/22 마감"
+        "asOf": "12/23 마감"
       },
       {
         "symbol": "KRXGOLD_DON",
         "label": "금 (KRX 1돈)",
         "labelEn": "Gold (KRX 1 don)",
-        "value": "584,625원",
-        "change": "-6,075원 (-1.03%)",
+        "value": "584,063원",
+        "change": "-562원 (-0.10%)",
         "dir": "down",
-        "asOf": "12/22 마감"
+        "asOf": "12/23 마감"
       },
       {
         "symbol": "XAUUSD",
         "label": "국제 금 (oz)",
         "labelEn": "Gold (COMEX)",
-        "value": "$3,607.30",
-        "change": "-0.8%",
-        "dir": "down",
-        "asOf": "12/22 마감"
+        "value": "$3,618.60",
+        "change": "+$11.30 (+0.31%)",
+        "dir": "up",
+        "asOf": "12/23 마감"
       }
     ]
   },
   "politicsNews": [
     {
-      "title": "정부, 오늘 제2차 공공기관 지방이전 계획 발표",
-      "titleEn": "Government to announce Phase 2 public institution relocation plan today",
-      "outlet": "연합뉴스",
-      "outletEn": "Yonhap News",
-      "date": "2026-12-23",
-      "metaEn": "Yonhap News · 2026-12-23",
-      "summary": "연합뉴스에 따르면 수도권 공공기관 350여 곳 중 이전 대상 확정안이 오늘 공개되며 주요 금융기관 포함 여부가 주목된다.",
-      "summaryEn": "Per Yonhap News, the government will unveil relocation targets among 350+ metro-area agencies today, with focus on key financial bodies.",
-      "url": "https://www.yna.co.kr/view/MYH20261223002800038"
-    },
-    {
-      "title": "‘탄핵 반대’ 필리버스터 오늘 종료…국민의힘, 추가 필리버스터 논의",
-      "titleEn": "Impeachment-protest filibuster set to end today; PPP weighs next move",
-      "outlet": "KBS 뉴스",
-      "outletEn": "KBS News",
-      "date": "2026-12-23",
-      "metaEn": "KBS News · 2026-12-23",
-      "summary": "KBS 뉴스에 따르면 기업구조조정 촉진법 필리버스터는 오늘 오후 종결될 전망이며, 국민의힘은 다른 상정 법안 추가 신청 여부를 의총에서 논의한다.",
-      "summaryEn": "Per KBS News, the filibuster on the Corporate Restructuring Act is expected to close this afternoon while PPP discusses further filings.",
-      "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8745892"
-    },
-    {
-      "title": "조희대 대법원장 탄핵 규탄 전국 대학생 총궐기…신촌~국회 행진",
-      "titleEn": "University students rally and march from Sinchon to National Assembly",
-      "outlet": "연합뉴스",
-      "outletEn": "Yonhap News",
-      "date": "2026-12-23",
-      "metaEn": "Yonhap News · 2026-12-23",
-      "summary": "연합뉴스 보도에 따르면 전국 대학 총학생회 공동행동이 오늘 집회와 도보 행진을 예고했으며 여야가 각각 대응 논의와 출근길 투쟁에 나선다.",
-      "summaryEn": "Per Yonhap News, student councils plan a rally and march today while both ruling and opposition parties hold separate responses.",
-      "url": "https://www.yna.co.kr/view/MYH20261223002800038"
-    },
-    {
-      "title": "野 원로들 대통합 촉구…장동혁·한동훈 오늘 가처분 심문",
-      "titleEn": "Opposition elders urge unity ahead of court injunction hearing today",
-      "outlet": "연합뉴스TV",
-      "outletEn": "Yonhap News TV",
-      "date": "2026-12-23",
-      "metaEn": "Yonhap News TV · 2026-12-23",
-      "summary": "연합뉴스TV에 따르면 국민의힘 전직 의원 등 원로들이 통합을 촉구한 가운데 당내 지도부와 한동훈 의원 간 가처분 심문이 오늘 열린다.",
-      "summaryEn": "Per Yonhap News TV, party elders called for unity as an injunction hearing proceeds today in Seoul Southern District Court.",
-      "url": "https://www.yonhapnewstv.co.kr/news?ct=2"
-    },
-    {
-      "title": "[오늘의 주요일정] 12월 23일 수요일 정치·국회 일정",
-      "titleEn": "Dec 23 political & National Assembly key schedule",
+      "title": "국회 본회의, 여야 합의 불발로 자동 산회…29일 본회의 열 듯",
+      "titleEn": "National Assembly plenary adjourns automatically; next session likely Dec 29",
       "outlet": "뉴시스",
       "outletEn": "Newsis",
+      "date": "2026-12-24",
+      "metaEn": "Newsis · 2026-12-24",
+      "summary": "뉴시스에 따르면 기촉법은 처리됐으나 남은 일몰법 8건을 둘러싼 여야 의사일정 합의가 불발되며 본회의가 24일 자정 자동 산회했다.",
+      "summaryEn": "Per Newsis, after passing the Corporate Restructuring Act, talks over 8 remaining sunset bills stalled and the session closed at midnight.",
+      "url": "https://www.newsis.com/view/NISX20261224_0003922110"
+    },
+    {
+      "title": "탄핵 대치에 일몰법 줄줄이 발목…본회의 자정 산회",
+      "titleEn": "Impeachment standoff stalls sunset bills as plenary ends at midnight",
+      "outlet": "연합뉴스",
+      "outletEn": "Yonhap News",
+      "date": "2026-12-24",
+      "metaEn": "Yonhap News · 2026-12-24",
+      "summary": "연합뉴스TV 보도에 따르면 국민의힘의 전면 필리버스터 예고와 민주당의 민생법안 처리 요구가 맞서며 예금자보호법·파병연장안 등이 보류됐다.",
+      "summaryEn": "Per Yonhap News, opposition filibuster plans and ruling party demands clashed, deferring key bills including troop deployment extension.",
+      "url": "https://www.yna.co.kr/view/MYH20261224001900038"
+    },
+    {
+      "title": "기업 워크아웃 2030년까지 연장…기촉법 국회 통과",
+      "titleEn": "Corporate workout law extended through 2030",
+      "outlet": "연합뉴스",
+      "outletEn": "Yonhap News",
       "date": "2026-12-23",
-      "metaEn": "Newsis · 2026-12-23",
-      "summary": "뉴시스 보도에 따르면 오전 제2차 공공기관 이전 브리핑과 각 당 최고위·의총, 오후 본회의 및 법원 심문기일이 이어진다.",
-      "summaryEn": "Per Newsis, today's agenda covers the relocation briefing, party meetings, plenary session and court hearings.",
-      "url": "https://www.newsis.com/view/NISX20261222_0003920159"
+      "metaEn": "Yonhap News · 2026-12-23",
+      "summary": "연합뉴스에 따르면 일몰을 사흘 앞두고 기업구조조정 촉진법 개정안이 재석 174인 중 찬성 172인으로 통과돼 2030년 말까지 연장됐다.",
+      "summaryEn": "Per Yonhap News, the amendment passed 172–0 (2 abstentions), extending corporate workout rules to end-2030.",
+      "url": "https://www.yna.co.kr/view/AKR20261223168701001"
+    },
+    {
+      "title": "국힘 송언석, '한국은행 지방 이전 방지법' 대표 발의",
+      "titleEn": "PPP lawmaker proposes bill shielding Bank of Korea from relocation",
+      "outlet": "연합뉴스",
+      "outletEn": "Yonhap News",
+      "date": "2026-12-24",
+      "metaEn": "Yonhap News · 2026-12-24",
+      "summary": "연합뉴스에 따르면 제2차 공공기관 지방이전을 둘러싸고 한국은행을 이전 대상에서 제외하는 개정안이 발의됐으며 지역별 이견도 이어진다.",
+      "summaryEn": "Per Yonhap News, a bill was filed to exempt the Bank of Korea from Phase 2 relocation amid broader regional debates.",
+      "url": "https://www.yna.co.kr/politics/national-assembly"
+    },
+    {
+      "title": "[오늘의 국회일정] 12월 24일 목요일 주요 정치 일정",
+      "titleEn": "Dec 24 National Assembly & political schedule",
+      "outlet": "연합뉴스",
+      "outletEn": "Yonhap News",
+      "date": "2026-12-24",
+      "metaEn": "Yonhap News · 2026-12-24",
+      "summary": "연합뉴스 보도에 따르면 오늘 의원실 세미나와 공공기관 이전·정치 현안 기자회견, 국민의힘 공주 현장 최고위 등이 열린다.",
+      "summaryEn": "Per Yonhap News, today features policy seminars, regional relocation briefings and PPP's field leadership meeting in Gongju.",
+      "url": "https://www.yna.co.kr/view/AKR20261223174800001"
     }
   ]
 }
