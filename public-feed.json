@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-12-25T09:05:00+09:00",
-  "updatedLabel": "2026. 12. 25. 09:05 (KST) 크리스마스 명언·AI쇼호스트·N배송·증시·금값·12개국 환율·정치·바우처 갱신",
-  "updatedLabelEn": "Dec 25, 2026 · 09:05 KST quote, AI host policy, N-Delivery, market, gold, 12-FX, politics & vouchers",
+  "updatedAt": "2026-12-26T09:05:00+09:00",
+  "updatedLabel": "2026. 12. 26. 09:05 (KST) 토요일 명언·AI라이브·N배송·정치·바우처(D-13) 갱신",
+  "updatedLabelEn": "Dec 26, 2026 · 09:05 KST quote, AI live, N-Delivery, politics & vouchers (D-13)",
   "dailyQuote": {
-    "text": "가장 큰 영광은 한 번도 실패하지 않음이 아니라, 넘어질 때마다 다시 일어서는 데 있다.",
-    "textEn": "The greatest glory in living lies not in never falling, but in rising every time we fall.",
-    "author": "넬슨 만델라",
-    "authorEn": "Nelson Mandela"
+    "text": "준비를 게을리하는 것은 실패를 준비하는 것이다.",
+    "textEn": "By failing to prepare, you are preparing to fail.",
+    "author": "벤자민 프랭클린",
+    "authorEn": "Benjamin Franklin"
   },
   "dailyWorkout": [
     {
@@ -47,9 +47,9 @@
       "org": "산업통상부 · KOTRA",
       "orgEn": "MOTIR · KOTRA",
       "date": "2026-12-21",
-      "deadline": "마감: 2027-01-08 18:00 (D-14)",
-      "deadlineEn": "Deadline: 2027-01-08 18:00 (D-14)",
-      "metaEn": "MOTIR · KOTRA · Deadline: 2027-01-08 18:00 (D-14)",
+      "deadline": "마감: 2027-01-08 18:00 (D-13)",
+      "deadlineEn": "Deadline: 2027-01-08 18:00 (D-13)",
+      "metaEn": "MOTIR · KOTRA · Deadline: 2027-01-08 18:00 (D-13)",
       "summary": "4대 전략산업(서비스·디지털 포함) 기업당 최대 2억 원 지원(선정기간 50일→30일 단축).",
       "summaryEn": "Up to KRW 200M per SME across 4 strategic industries (incl. services & digital); selection cut from 50 to 30 days.",
       "url": "https://www.exportvoucher.com/portal/board/boardView?active_menu_cd=EZ005004000&bbs_id=1&end_date=&ntt_id=13260&pageNo=1&pageUnit=10&search_text=&search_type=SJ&start_date="
@@ -60,9 +60,9 @@
       "org": "산업통상부 · KOTRA",
       "orgEn": "MOTIR · KOTRA",
       "date": "2026-12-21",
-      "deadline": "마감: 2027-01-08 18:00 (D-14)",
-      "deadlineEn": "Deadline: 2027-01-08 18:00 (D-14)",
-      "metaEn": "MOTIR · KOTRA · Deadline: 2027-01-08 18:00 (D-14)",
+      "deadline": "마감: 2027-01-08 18:00 (D-13)",
+      "deadlineEn": "Deadline: 2027-01-08 18:00 (D-13)",
+      "metaEn": "MOTIR · KOTRA · Deadline: 2027-01-08 18:00 (D-13)",
       "summary": "미국 관세·EU/영국 통상규제 대응 긴급 지원 — 기업당 최대 1.5억 원, 패스트트랙 선정(1/15 발표).",
       "summaryEn": "Emergency support for US tariff / EU-UK trade barriers — up to KRW 150M per company, fast-track selection (Jan 15).",
       "url": "https://www.exportvoucher.com/portal/board/boardView?bbs_id=1&ntt_id=13261"
@@ -73,15 +73,26 @@
       "org": "기업마당 · 산업통상부",
       "orgEn": "Bizinfo · MOTIR",
       "date": "2026-12-21",
-      "deadline": "2026-12-21 ~ 2027-01-08 (D-14)",
-      "deadlineEn": "2026-12-21 ~ 2027-01-08 (D-14)",
-      "metaEn": "Bizinfo · MOTIR · 2026-12-21 ~ 2027-01-08 (D-14)",
+      "deadline": "2026-12-21 ~ 2027-01-08 (D-13)",
+      "deadlineEn": "2026-12-21 ~ 2027-01-08 (D-13)",
+      "metaEn": "Bizinfo · MOTIR · 2026-12-21 ~ 2027-01-08 (D-13)",
       "summary": "공고문 PDF/HWPX 첨부 · 통합안내센터 02-6004-8400 · NICE 원클릭 02-3771-1050.",
       "summaryEn": "Official PDF/HWPX guidelines attached · Call center 02-6004-8400 · NICE One-Click 02-3771-1050.",
       "url": "https://www.bizinfo.go.kr/web/lay1/bbs/S1T122C128/AS/74/view.do?pblancId=PBLN_000000000126498"
     }
   ],
   "industryNews": [
+    {
+      "title": "3주 걸리던 라이브커머스 제작 열흘로…브이캣, 네이버와 'AI 라이브' 확대",
+      "titleEn": "Vcat & Naver expand 'AI Live' — production cut from 3 weeks to 10 days",
+      "outlet": "머니투데이",
+      "outletEn": "Money Today",
+      "date": "2026-12-26",
+      "isNew": true,
+      "summary": "상품 정보·요청서 입력만으로 기획·대본·쇼호스트·배경 제작 자동화. 작업량 70%↓, 향후 3~5일 단축 목표.",
+      "summaryEn": "Automates script, host & scenes from product brief; cuts manual workload 70%+, targeting 3–5 days.",
+      "url": "https://www.mt.co.kr/future/2026/12/22/2026122207591531621"
+    },
     {
       "title": "네이버 쇼핑라이브 'AI 쇼호스트' 기준 완화…10분 영상 최대 1시간 반복 송출",
       "titleEn": "Naver Shopping Live relaxes 'AI Show Host' rules — up to 1-hour loop",
@@ -91,7 +102,7 @@
       "isNew": true,
       "summary": "내년 1월 초 시행. AI 고지·실시간 채팅 응대 조건으로 10분 이상 AI 진행 영상을 1시간 이내 반복 송출 허용.",
       "summaryEn": "Effective early Jan 2027: 10+ min AI host videos may loop up to 1 hour with AI disclosure & live chat replies.",
-      "url": "https://www.inews24.com/view/9992009"
+      "url": "https://news.nate.com/view/20261225n02446"
     },
     {
       "title": "TV 앞 손님 줄어든 홈쇼핑…GS·현대·NS·롯데·KT알파 AI 방송 전면 확대",
@@ -99,7 +110,7 @@
       "outlet": "매일경제",
       "outletEn": "Maeil Business",
       "date": "2026-12-24",
-      "isNew": true,
+      "isNew": false,
       "summary": "GS샵 AR 제작 기간 20일→10일 단축, KT알파 AI 셀럽 방송 제작비 최대 90% 절감, 롯데 엘라이브 AI 정규 편성.",
       "summaryEn": "GS Shop cuts AR production from 20 to 10 days; KT Alpha saves up to 90% via AI celeb; Lotte schedules AI live shows.",
       "url": "https://www.mk.co.kr/news/business/12242501"
@@ -113,18 +124,7 @@
       "isNew": false,
       "summary": "4년 연속 역성장 속 현대홈쇼핑 AI-REAL 비용 80% 절감·매출 목표 120% 달성, CJ온스타일 자막 제작 1시간→5분.",
       "summaryEn": "Hyundai AI-REAL cuts partner costs 80% and hits 120% of sales target; CJ OnStyle trims captions from 1h to 5m.",
-      "url": "https://news.nate.com/view/20261223n02385"
-    },
-    {
-      "title": "[기고] 촬영 없이 만드는 영상…AI 생성·4DGS·가상화 3갈래 전환",
-      "titleEn": "[Op-Ed] Video without cameras: generation, 4DGS & substitution",
-      "outlet": "방송기술저널",
-      "outletEn": "Broadcast Tech Journal",
-      "date": "2026-12-23",
-      "isNew": false,
-      "summary": "미디어 사업자 88%가 AI 경험, 실제 제작 활용률 42.6%. 공정 단위 비용 측정과 AI 고지 설계가 핵심 과제로 부상.",
-      "summaryEn": "88% of media firms tried AI (42.6% in production); process-level cost tracking and disclosure design are key.",
-      "url": "http://journal.kobeta.com/%ea%b8%b0%ea%b3%a0-%ec%b4%ac%ec%98%81-%ec%97%86%ec%9d%b4-%eb%a7%8c%eb%93%9c%eb%8a%94-%ec%98%81%ec%83%81/"
+      "url": "https://www.segye.com/newsView/20261222516350"
     }
   ],
   "logisticsNews": [
@@ -174,8 +174,8 @@
     }
   ],
   "marketBrief": {
-    "asOf": "2026-12-24 마감 (12/25 성탄절 휴장)",
-    "asOfEn": "Dec 24, 2026 close (KR/US closed Dec 25)",
+    "asOf": "2026-12-24 마감 (주말·성탄절 휴장)",
+    "asOfEn": "Dec 24, 2026 close (weekend/holiday closed)",
     "summary": "미·중 무역휴전 6개월 연장 소식에 코스피(+0.44%)와 미국 3대 지수(S&P +0.71%, 나스닥 +0.63%) 모두 상승 마감했습니다. KRX 금 1g은 157,540원(+1.15%, 1돈 590,775원), 국제 금도 $3,646.70(+0.78%)로 이틀째 반등했습니다.",
     "summaryEn": "KOSPI (+0.44%) and US stocks (S&P +0.71%, Nasdaq +0.63%) rose on a 6-month US-China trade truce extension. KRX gold rebounded to KRW 157,540/g (+1.15%, KRW 590,775/don); COMEX gold rose to $3,646.70 (+0.78%).",
     "aiView": {
@@ -394,48 +394,48 @@
   },
   "politicsNews": [
     {
+      "title": "張 도보투쟁·당은 시민문화제…국힘, '曺탄핵반대' 연휴 여론전",
+      "titleEn": "PPP continues holiday campaign opposing CJ impeachment: march & rally",
+      "outlet": "연합뉴스",
+      "outletEn": "Yonhap News",
+      "date": "2026-12-26",
+      "isNew": true,
+      "summary": "장동혁 대표 도보투쟁 사흘째(오산→수원 45km, 28일 국회 도착 예정). 당은 헌재 인근 2차 시민문화제 개최(연합뉴스 보도).",
+      "summaryEn": "Jang Dong-hyuk marches 45km on day 3 (arriving Assembly Dec 28); PPP holds 2nd rally near Constitutional Court (Yonhap).",
+      "url": "https://www.yna.co.kr/view/AKR20261225042900001?section=politics%2Fnational-assembly"
+    },
+    {
+      "title": "국회 조희대 탄핵소추단 '헌재에 주 2~3회 집중심리 요청 방침'",
+      "titleEn": "Impeachment panel plans to request 2–3 focused hearings per week",
+      "outlet": "연합뉴스",
+      "outletEn": "Yonhap News",
+      "date": "2026-12-25",
+      "isNew": true,
+      "summary": "민주당 주도 탄핵소추단이 29일 첫 변론준비기일 앞두고 주 2~3회 집중심리 요청 입장 발표(연합뉴스 보도).",
+      "summaryEn": "Ahead of Dec 29 preparatory hearing, the panel seeks 2–3 sessions weekly (Yonhap).",
+      "url": "https://www.yna.co.kr/view/AKR20261225026000001"
+    },
+    {
+      "title": "李대통령 '잘 키우면 열 끌로드 안부럽다'…'모두의 AI' 독려",
+      "titleEn": "President Lee promotes public AI service 'All's AI'",
+      "outlet": "연합뉴스",
+      "outletEn": "Yonhap News",
+      "date": "2026-12-25",
+      "isNew": false,
+      "summary": "이재명 대통령이 해외 AI 의존 경계 취지로 정부 대국민 AI 서비스 '모두의 AI' 활용 독려(연합뉴스 보도).",
+      "summaryEn": "President Lee urged domestic adoption of the public AI service on X (Yonhap).",
+      "url": "https://www.yna.co.kr/view/AKR20261225036800001"
+    },
+    {
       "title": "與野, 조희대 대법원장 탄핵 대치에 본회의 파행…29일 민생·일몰법 처리 공방",
       "titleEn": "Ruling & opposition clash over CJ impeachment; Dec 29 sunset-bill vote uncertain",
       "outlet": "뉴시스",
       "outletEn": "Newsis",
       "date": "2026-12-25",
-      "isNew": true,
+      "isNew": false,
       "summary": "민주당은 29일 본회의 일몰법 처리를 촉구, 국민의힘은 탄핵소추 취소 결의안 선상정을 요구하며 대치 지속(뉴시스 보도).",
       "summaryEn": "DP urges passing sunset bills on Dec 29; PPP demands putting an impeachment-withdrawal resolution first (Newsis).",
       "url": "https://www.newsis.com/view/NISX20261224_0003923417"
-    },
-    {
-      "title": "與, 29일 일몰법 일괄처리 추진…'전면 필버' 국힘 대응 수위 주목",
-      "titleEn": "DP pushes batch sunset-bill vote Dec 29; focus on PPP filibuster scope",
-      "outlet": "연합뉴스",
-      "outletEn": "Yonhap News",
-      "date": "2026-12-24",
-      "isNew": true,
-      "summary": "예금자보호법 등 일몰법 8건과 해외파병 연장안 4건의 연내 처리를 두고 여야가 물밑 협상 전망(연합뉴스 보도).",
-      "summaryEn": "Parties face year-end deadline on 8 sunset bills and 4 troop-deployment extensions (Yonhap).",
-      "url": "https://www.yna.co.kr/view/AKR20261224078800001"
-    },
-    {
-      "title": "정점식, 민주당에 '여야 합의로 탄핵안 철회하자' 제안",
-      "titleEn": "PPP floor leader proposes bipartisan withdrawal of impeachment motion",
-      "outlet": "연합뉴스",
-      "outletEn": "Yonhap News",
-      "date": "2026-12-24",
-      "isNew": false,
-      "summary": "정점식 국민의힘 원내대표가 취소 결의안 상정과 여야 합의 철회를 요구하며 본회의 즉시 개의 촉구(연합뉴스 보도).",
-      "summaryEn": "Chung Jeom-sik called for immediate plenary debate on withdrawing the impeachment motion (Yonhap).",
-      "url": "https://www.yna.co.kr/view/AKR20261224075500001"
-    },
-    {
-      "title": "張 194km 도보투쟁·鄭 서울 피켓시위…여론전 사활",
-      "titleEn": "PPP leadership launches 194km march and Seoul subway-station picketing",
-      "outlet": "연합뉴스",
-      "outletEn": "Yonhap News",
-      "date": "2026-12-24",
-      "isNew": false,
-      "summary": "장동혁 대표는 28일까지 공주~국회 도보행진, 정점식 원내대표는 서울 6개 권역 출근길 피켓시위 진행(연합뉴스 보도).",
-      "summaryEn": "Jang Dong-hyuk marches 194km to Assembly through Dec 28 while Chung leads station picketing (Yonhap).",
-      "url": "https://www.yna.co.kr/view/AKR20261224050951001"
     }
   ]
 }
