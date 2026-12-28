@@ -1,12 +1,13 @@
 {
-  "updatedAt": "2026-12-27T09:05:00+09:00",
-  "updatedLabel": "2026. 12. 27. 09:05 (KST) 일요일 명언·AI라이브·N배송·정치·바우처(D-12) 갱신",
-  "updatedLabelEn": "Dec 27, 2026 · 09:05 KST quote, AI live, N-Delivery, politics & vouchers (D-12)",
+  "updatedAt": "2026-12-28T09:05:00+09:00",
+  "updatedLabel": "2026-12-28(월) 09:05 업데이트 · v2.4.0 주간 배포 준비 완료",
+  "updatedLabelEn": "Updated 2026-12-28 (Mon) 09:05 KST · v2.4.0 weekly release ready",
   "dailyQuote": {
-    "text": "기회는 대부분 작업복 차림의 힘든 일처럼 보이기 때문에 놓치고 만다.",
-    "textEn": "Opportunity is missed by most people because it is dressed in overalls and looks like work.",
-    "author": "토머스 에디슨",
-    "authorEn": "Thomas A. Edison"
+    "text": "가장 큰 영광은 한 번도 넘어지지 않는 것이 아니라, 넘어질 때마다 다시 일어서는 데 있다.",
+    "textEn": "The greatest glory in living lies not in never falling, but in rising every time we fall.",
+    "author": "공자 · 넬슨 만델라 인용",
+    "authorEn": "Confucius / popularized by Nelson Mandela",
+    "source": "2026-12-28 오늘의 한마디"
   },
   "dailyWorkout": [
     {
@@ -47,9 +48,9 @@
       "org": "산업통상부 · KOTRA",
       "orgEn": "MOTIR · KOTRA",
       "date": "2026-12-21",
-      "deadline": "마감: 2027-01-08 18:00 (D-12)",
-      "deadlineEn": "Deadline: 2027-01-08 18:00 (D-12)",
-      "metaEn": "MOTIR · KOTRA · Deadline: 2027-01-08 18:00 (D-12)",
+      "deadline": "마감: 2027-01-08 18:00 (D-11)",
+      "deadlineEn": "Deadline: 2027-01-08 18:00 (D-11)",
+      "metaEn": "MOTIR · KOTRA · Deadline: 2027-01-08 18:00 (D-11)",
       "summary": "4대 전략산업(서비스·디지털 포함) 기업당 최대 2억 원 지원(선정기간 50일→30일 단축).",
       "summaryEn": "Up to KRW 200M per SME across 4 strategic industries (incl. services & digital); selection cut from 50 to 30 days.",
       "url": "https://www.exportvoucher.com/portal/board/boardView?active_menu_cd=EZ005004000&bbs_id=1&end_date=&ntt_id=13260&pageNo=1&pageUnit=10&search_text=&search_type=SJ&start_date="
@@ -60,9 +61,9 @@
       "org": "산업통상부 · KOTRA",
       "orgEn": "MOTIR · KOTRA",
       "date": "2026-12-21",
-      "deadline": "마감: 2027-01-08 18:00 (D-12)",
-      "deadlineEn": "Deadline: 2027-01-08 18:00 (D-12)",
-      "metaEn": "MOTIR · KOTRA · Deadline: 2027-01-08 18:00 (D-12)",
+      "deadline": "마감: 2027-01-08 18:00 (D-11)",
+      "deadlineEn": "Deadline: 2027-01-08 18:00 (D-11)",
+      "metaEn": "MOTIR · KOTRA · Deadline: 2027-01-08 18:00 (D-11)",
       "summary": "미국 관세·EU/영국 통상규제 대응 긴급 지원 — 기업당 최대 1.5억 원, 패스트트랙 선정(1/15 발표).",
       "summaryEn": "Emergency support for US tariff / EU-UK trade barriers — up to KRW 150M per company, fast-track selection (Jan 15).",
       "url": "https://www.exportvoucher.com/portal/board/boardView?bbs_id=1&ntt_id=13261"
@@ -73,9 +74,9 @@
       "org": "기업마당 · 산업통상부",
       "orgEn": "Bizinfo · MOTIR",
       "date": "2026-12-21",
-      "deadline": "2026-12-21 ~ 2027-01-08 (D-12)",
-      "deadlineEn": "2026-12-21 ~ 2027-01-08 (D-12)",
-      "metaEn": "Bizinfo · MOTIR · 2026-12-21 ~ 2027-01-08 (D-12)",
+      "deadline": "2026-12-21 ~ 2027-01-08 (D-11)",
+      "deadlineEn": "2026-12-21 ~ 2027-01-08 (D-11)",
+      "metaEn": "Bizinfo · MOTIR · 2026-12-21 ~ 2027-01-08 (D-11)",
       "summary": "공고문 PDF/HWPX 첨부 · 통합안내센터 02-6004-8400 · NICE 원클릭 02-3771-1050.",
       "summaryEn": "Official PDF/HWPX guidelines attached · Call center 02-6004-8400 · NICE One-Click 02-3771-1050.",
       "url": "https://www.bizinfo.go.kr/web/lay1/bbs/S1T122C128/AS/74/view.do?pblancId=PBLN_000000000126498"
@@ -174,15 +175,15 @@
     }
   ],
   "marketBrief": {
-    "asOf": "2026-12-24 마감 (주말·성탄절 휴장)",
-    "asOfEn": "Dec 24, 2026 close (weekend/holiday closed)",
-    "summary": "미·중 무역휴전 6개월 연장 소식에 코스피(+0.44%)와 미국 3대 지수(S&P +0.71%, 나스닥 +0.63%) 모두 상승 마감했습니다. KRX 금 1g은 157,540원(+1.15%, 1돈 590,775원), 국제 금도 $3,646.70(+0.78%)로 이틀째 반등했습니다.",
-    "summaryEn": "KOSPI (+0.44%) and US stocks (S&P +0.71%, Nasdaq +0.63%) rose on a 6-month US-China trade truce extension. KRX gold rebounded to KRW 157,540/g (+1.15%, KRW 590,775/don); COMEX gold rose to $3,646.70 (+0.78%).",
+    "asOf": "2026-12-28 08:00 KST (증시 12/24 종가 · 환율 12/27~28 NDF 기준)",
+    "asOfEn": "As of 2026-12-28 08:00 KST (equities Dec 24 close · FX Dec 27–28 NDF)",
+    "summary": "연말 마지막 거래 주간 개장. 배당락·미 국채금리·FOMC 의사록·미 대중국 칩통제법이 핵심 변수입니다.",
+    "summaryEn": "Final trading week of 2026 opens; ex-dividend flows, US Treasury yields, FOMC minutes, and chip export rules are key.",
     "aiView": {
-      "label": "분할 접근 · 관망",
-      "labelEn": "Staged / Watch",
-      "note": "참고용(투자 권유 아님): 12/25 성탄절 휴장·연말 한산한 거래량 구간. 미·중 휴전 연장은 우호적이나 연준 긴축 경계와 연고점 대비 -41% 하락한 금 변동성 감안해 추격 매수보다 분할 접근이 무난합니다.",
-      "noteEn": "For reference only (not investment advice): holiday-thin volume on Dec 25; trade-truce extension helps equities, while Fed tightening risk & volatile gold favor staged entries over chasing."
+      "label": "관망 · 분할 접근",
+      "labelEn": "Wait & Scale In",
+      "reason": "연말 거래량 감소·배당락 변동성과 미 금리/FOMC 의사록을 확인한 뒤 대응이 유리합니다. (참고용 · 투자 권유 아님)",
+      "reasonEn": "Thin year-end liquidity, ex-dividend swings, and FOMC minutes favor patience. (Info only, not investment advice)"
     },
     "items": [
       {
@@ -394,48 +395,48 @@
   },
   "politicsNews": [
     {
-      "title": "여야, 29일 필버 대치 예고…세밑 '일몰법 안되면 네 탓' 공방",
-      "titleEn": "Rival parties brace for Dec 29 filibuster clash over expiring bills",
+      "title": "여야, 29일 본회의 앞두고 '일몰법 8건' 대치…與 \"민생 볼모\" vs 野 \"탄핵 취소 결의안 상정 시 철회\"",
+      "titleEn": "Rival parties clash over 8 sunset bills ahead of Dec 29 plenary session",
+      "outlet": "뉴시스",
+      "outletEn": "Newsis",
+      "date": "2026-12-28",
+      "summary": "민주당은 29일 본회의에서 청년고용촉진특별법 등 8개 일몰법 처리를 촉구했고, 국민의힘 정점식 원내대표는 조희대 대법원장 탄핵 취소 결의안을 상정하면 필리버스터를 철회하겠다고 맞섰습니다.",
+      "summaryEn": "DP urged passage of 8 sunset bills on Dec 29; PPP floor leader said filibusters would be lifted if a motion canceling the impeachment is tabled.",
+      "url": "https://www.newsis.com/view/NISX20261227_0003924942",
+      "isNew": true
+    },
+    {
+      "title": "헌재, 내일 조희대 대법원장 탄핵심판 첫 변론준비기일 앞두고 재판관회의",
+      "titleEn": "Constitutional Court holds justices' meeting ahead of first preparatory hearing",
+      "outlet": "연합뉴스",
+      "outletEn": "Yonhap News",
+      "date": "2026-12-28",
+      "summary": "헌법재판소가 29일 첫 변론준비기일을 앞두고 오늘 재판관회의를 열어 국회 탄핵소추단의 증인 32명 신청과 조기 각하 요구 등 쟁점을 점검합니다.",
+      "summaryEn": "The Constitutional Court reviews 32 witness requests and dismissal demands ahead of tomorrow's first preparatory hearing.",
+      "url": "https://www.yna.co.kr/view/MYH20261228003500038",
+      "isNew": true
+    },
+    {
+      "title": "野 장동혁, 194km 도보행진 마무리 대국민 보고대회…오세훈·한동훈도 규탄 행보",
+      "titleEn": "PPP wraps 194km march with rally; Oh and Han continue separate protests",
       "outlet": "연합뉴스",
       "outletEn": "Yonhap News",
       "date": "2026-12-27",
-      "isNew": true,
-      "summary": "29일 본회의에서 청년고용촉진법·지방세특례법 등 일몰법 8건과 파병 연장안 4건 처리를 앞두고 여야가 필리버스터 여부로 대치 중(연합뉴스 보도).",
-      "summaryEn": "Ahead of the Dec 29 plenary session, parties remain deadlocked over filibustering 8 sunset bills (Yonhap).",
-      "url": "https://www.yna.co.kr/view/AKR20261226045200001"
+      "summary": "국민의힘 장동혁 대표가 나흘간 약 194km 도보투쟁을 마치고 오늘 국회에서 대국민 보고대회를 열며, 대통령의 '권한' SNS 발언을 두고 여야 공방이 이어졌습니다.",
+      "summaryEn": "PPP leader Jang wraps up his 4-day march with a rally at the Assembly while clashes intensify over the president's social media remarks.",
+      "url": "https://www.yna.co.kr/view/MYH20261227015300038",
+      "isNew": true
     },
     {
-      "title": "李대통령, 국힘에 '필버 철회' 요청…'한은 이전 반대' 비판도",
-      "titleEn": "President Lee urges PPP to drop filibuster & questions BOK relocation stance",
+      "title": "트럼프 \"대중국 칩통제 강화 법안 서명 않겠다…발효는 허용\"",
+      "titleEn": "Trump says he won't sign China chip-control bill but will let it take effect",
       "outlet": "연합뉴스",
       "outletEn": "Yonhap News",
-      "date": "2026-12-26",
-      "isNew": true,
-      "summary": "이재명 대통령이 SNS로 청년고용촉진법 등 일몰법안 필리버스터 철회를 요청하고, 한국은행 세종 이전 반대 이유 설명을 요구(연합뉴스 보도).",
-      "summaryEn": "President Lee asked the PPP via X to drop the sunset-bill filibuster and explain opposing BOK's Sejong move (Yonhap).",
-      "url": "https://www.yna.co.kr/view/AKR20261226028452001"
-    },
-    {
-      "title": "野 '탄핵 입장부터 밝혀야…소추 취소하면 필버 중단'",
-      "titleEn": "PPP says filibuster will end if impeachment motion is withdrawn",
-      "outlet": "연합뉴스",
-      "outletEn": "Yonhap News",
-      "date": "2026-12-26",
-      "isNew": true,
-      "summary": "국민의힘은 대법원장 탄핵소추 취소에 합의하면 필리버스터가 중단될 것이라며 맞섰고, 민주당은 민생법안 거래 불가 입장으로 응수(연합뉴스 보도).",
-      "summaryEn": "PPP tied ending the filibuster to withdrawing the CJ impeachment; DP rejected linking livelihood bills (Yonhap).",
-      "url": "https://www.yna.co.kr/view/MYH20261226011700038"
-    },
-    {
-      "title": "張 도보투쟁·韓 만민공동회·吳는 1인시위…연휴 탄핵반대 여론전",
-      "titleEn": "Conservative figures wage separate holiday campaigns against impeachment",
-      "outlet": "연합뉴스",
-      "outletEn": "Yonhap News",
-      "date": "2026-12-26",
-      "isNew": false,
-      "summary": "장동혁 대표 도보행진(용인 기흥역 시국선언·28일 국회 도착 예정), 한동훈 의원 만민공동회, 오세훈 시장 27일 광화문 1인시위 예고(연합뉴스 보도).",
-      "summaryEn": "Jang marches toward Assembly (Dec 28), Han holds rally, and Seoul Mayor Oh plans solo picket Dec 27 (Yonhap).",
-      "url": "https://www.yna.co.kr/view/AKR20261226024351001"
+      "date": "2026-12-28",
+      "summary": "도널드 트럼프 미국 대통령이 미중 관계 부담을 이유로 법안에 서명하지 않겠다고 하면서도 거부권 없이 발효는 허용하겠다고 밝혔습니다.",
+      "summaryEn": "Trump says he will decline to sign the stricter China semiconductor export control bill while allowing it to take effect without a veto.",
+      "url": "https://www.yna.co.kr/view/MYH20261228003500038",
+      "isNew": true
     }
   ]
 }
