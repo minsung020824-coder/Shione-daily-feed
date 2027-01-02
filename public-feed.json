@@ -1,18 +1,18 @@
 {
-  "updatedAt": "2027-01-01T09:02:00+09:00",
-  "updatedLabel": "2027.01.01(금) 09:02 업데이트",
-  "updatedLabelEn": "Updated Jan 1, 2027 09:02 KST",
+  "updatedAt": "2027-01-02T09:02:00+09:00",
+  "updatedLabel": "2027.01.02(토) 09:02 업데이트",
+  "updatedLabelEn": "Updated Jan 2, 2027 09:02 KST",
   "dailyQuote": {
-    "date": "2027-01-01",
-    "author": "존 록펠러 (John D. Rockefeller)",
-    "authorEn": "John D. Rockefeller",
-    "quote": "위대한 일을 위해 좋은 것을 포기하는 것을 두려워하지 마라.",
-    "quoteEn": "Don't be afraid to give up the good to go for the great.",
-    "text": "위대한 일을 위해 좋은 것을 포기하는 것을 두려워하지 마라.",
-    "textEn": "Don't be afraid to give up the good to go for the great.",
-    "theme": "새해 · 도약",
-    "themeEn": "New Year · Leap",
-    "source": "2027-01-01 오늘의 한마디"
+    "date": "2027-01-02",
+    "author": "랄프 왈도 에머슨 (Ralph Waldo Emerson)",
+    "authorEn": "Ralph Waldo Emerson",
+    "quote": "항상 당신이 하려고 마음먹은 일을 하라. 두려움의 죽음은 필연적이다.",
+    "quoteEn": "Always do what you are afraid to do.",
+    "text": "항상 당신이 하려고 마음먹은 일을 하라. 두려움의 죽음은 필연적이다.",
+    "textEn": "Always do what you are afraid to do.",
+    "theme": "실행 · 용기",
+    "themeEn": "Action · Courage",
+    "source": "2027-01-02 오늘의 한마디"
   },
   "dailyWorkout": [
     {
@@ -54,12 +54,12 @@
       "org": "산업통상자원부 · KOTRA",
       "orgEn": "MOTIE · KOTRA",
       "budget": "525억 원",
-      "deadline": "2027-01-08 18:00 (D-7)",
-      "deadlineEn": "Jan 8, 2027 18:00 (D-7)",
+      "deadline": "2027-01-08 18:00 (D-6)",
+      "deadlineEn": "Jan 8, 2027 18:00 (D-6)",
       "summary": "수출 중소·중견기업 마케팅·영상제작·홍보 지원. 부가가치세과세표준증명 등 기존 키트 활용 가능.",
       "summaryEn": "Export marketing, video production, and promotion voucher for SMEs. Existing VAT certificate kit reusable.",
       "status": "open",
-      "url": "https://www.exportvoucher.com"
+      "url": "https://www.exportvoucher.com/portal/board/boardView?bbs_id=1&ntt_id=13260"
     },
     {
       "id": "emergency-voucher-2027-1",
@@ -68,12 +68,12 @@
       "org": "산업통상자원부 · 중소벤처기업부",
       "orgEn": "MOTIE · MSS",
       "budget": "424억 원",
-      "deadline": "2027-01-08 18:00 (D-7)",
-      "deadlineEn": "Jan 8, 2027 18:00 (D-7)",
-      "summary": "대외 통상환경 변화 대응 수출기업 긴급 지원. 패키지바우처와 마감일 동일(D-8).",
-      "summaryEn": "Emergency trade-shift support for exporters. Same Jan 8 deadline (D-8).",
+      "deadline": "2027-01-08 18:00 (D-6)",
+      "deadlineEn": "Jan 8, 2027 18:00 (D-6)",
+      "summary": "대외 통상환경 변화 대응 수출기업 긴급 지원. 패키지바우처와 마감일 동일(D-6).",
+      "summaryEn": "Emergency trade-shift support for exporters. Same Jan 8 deadline (D-6).",
       "status": "open",
-      "url": "https://www.exportvoucher.com"
+      "url": "https://www.exportvoucher.com/portal/board/boardView?bbs_id=1&ntt_id=13261"
     },
     {
       "id": "bizinfo-2026-757",
@@ -82,35 +82,35 @@
       "org": "기업마당 (중소벤처기업부)",
       "orgEn": "Bizinfo (MSS)",
       "budget": "통합 공고",
-      "deadline": "2027-01-08 18:00 (D-7)",
-      "deadlineEn": "Jan 8, 2027 18:00 (D-7)",
+      "deadline": "2027-01-08 18:00 (D-6)",
+      "deadlineEn": "Jan 8, 2027 18:00 (D-6)",
       "summary": "수출바우처 신청 자격·제출서류·가점 기준 통합 공고. 시오네 벤처·연구소·ISO·ESG 가점 확인 필수.",
       "summaryEn": "Integrated eligibility, documents, and bonus criteria. Check SHIONE Venture/R&D Lab/ISO/ESG credits.",
       "status": "open",
-      "url": "https://www.bizinfo.go.kr"
+      "url": "https://www.exportvoucher.com/portal/board/boardView?bbs_id=1&ntt_id=13259"
     }
   ],
   "industryNews": [
     {
-      "title": "네이버 쇼핑라이브, 1월 초부터 'AI 쇼호스트' 10분 영상 1시간 반복 송출 허용",
-      "titleEn": "Naver Shopping Live eases rules to loop 10-min AI showhost videos up to 1 hour",
+      "title": "네이버 쇼핑라이브, 1월 4일부터 'AI 쇼호스트' 10분 영상 1시간 반복 송출 허용",
+      "titleEn": "Naver Shopping Live allows looping 10-min AI showhost videos up to 1 hr from Jan 4",
       "outlet": "아이뉴스24",
       "outletEn": "iNews24",
       "date": "2026-12-25",
-      "summary": "사전 제작 AI 쇼호스트 영상의 1시간 반복 송출을 허용하되 AI 콘텐츠 표시와 실시간 채팅 응대 의무를 유지해 소상공인 방송 문턱을 낮춘다.",
-      "summaryEn": "Sellers can loop 10+ minute AI host videos for up to 1 hour starting early Jan, provided AI disclosure and live chat support remain.",
+      "summary": "2027년 1월 4일 개정 운영정책 시행. AI 콘텐츠 표시와 실시간 채팅 응대 의무를 유지하는 조건으로 10분 이상 AI 영상 반복 송출이 가능해진다.",
+      "summaryEn": "Effective Jan 4, sellers can loop 10+ minute AI host videos for up to 1 hour if AI labeling and live chat support remain.",
       "url": "https://www.inews24.com/view/9992009",
       "isNew": true
     },
     {
-      "title": "바이두 AI 쇼호스트 사례 분석…실시간 문답은 여전히 사람이 매출 좌우",
-      "titleEn": "Baidu AI showhost study finds live human Q&A still drives sales lift",
-      "outlet": "동아일보",
-      "outletEn": "Dong-A Ilbo",
-      "date": "2026-12-31",
-      "summary": "실사형 디지털 휴먼 제작비는 약 80% 줄었지만, 쿠폰 마감 등 변동 조건과 실시간 댓글 응대는 사람 담당자 투입 시 판매량이 약 25% 높게 나타났다.",
-      "summaryEn": "Digital human production costs fell 80%, yet live human responses to audience questions lifted daily unit sales by ~25%.",
-      "url": "https://www.donga.com/news/It/article/all/20261231/135300486/1",
+      "title": "3주 걸리던 라이브커머스 제작 열흘로…브이캣, 네이버와 'AI 라이브' 확대",
+      "titleEn": "Vcat and Naver expand AI Live, cutting live-commerce production from 3 weeks to 10 days",
+      "outlet": "머니투데이",
+      "outletEn": "MoneyToday",
+      "date": "2026-12-22",
+      "summary": "상품 정보와 요청서로 기획·대본·쇼호스트·배경까지 생성해 작업량을 70% 이상 줄였으며, 향후 제작 기간 3~5일 단축을 목표로 한다.",
+      "summaryEn": "AI generates planning, script, host, and studio backgrounds, cutting manual workload over 70% with a goal of 3–5 days.",
+      "url": "https://www.mt.co.kr/future/2026/12/22/2026122207591531621",
       "isNew": true
     },
     {
@@ -127,26 +127,26 @@
   ],
   "logisticsNews": [
     {
-      "title": "네이버 'N배송 FBN' 오늘(1/1)부터 출고량별 차등 단가·보관료 개편 시행",
-      "titleEn": "Naver N-Delivery FBN launches tiered fulfillment pricing today (Jan 1)",
-      "outlet": "조선비즈",
-      "outletEn": "ChosunBiz",
-      "date": "2026-12-29",
-      "summary": "월 7만 건 이상 출고 시 극소형 출고비가 2,950원(-16.9%)으로 낮아지고, 5천 건 미만은 3,720원(+4.8%)으로 조정되며 15일 무료 보관 후 부피·기간별 요율이 적용된다.",
-      "summaryEn": "High-volume sellers (70k+/mo) get 16.9% lower outbound fees while small sellers pay +4.8%; storage fees shift to CBM/duration after 15 free days.",
-      "url": "https://biz.chosun.com/distribution/channel/2026/12/29/MT6O4JWA6REWNKKEJKZMMQZZWE/",
+      "title": "AI 쇼핑 시대 승부처는 '배송'…네이버, '물류 어벤져스' 띄웠다",
+      "titleEn": "Naver rallies 'logistics avengers' as NFA GMV jumps 171%",
+      "outlet": "이코노미스트",
+      "outletEn": "Economist KR",
+      "date": "2027-01-02",
+      "summary": "NFA 물류사 물동량이 3년간 40%+, 관련 거래액이 171% 증가했다. 테크타카(아르고) 통합반품·패션전문센터, 컬리넥스트마일 새벽배송 등 분야별 연합을 확대 중이다.",
+      "summaryEn": "NFA parcel volume grew 40%+ and GMV rose 171%; Naver expands specialized hubs with Techtaka (returns/fashion) and Kurly Nextmile.",
+      "url": "https://economist.co.kr/article/view/ecn202612290002",
       "isNew": true
     },
     {
-      "title": "네이버, NFA·네이버로직스 기반으로 중소 판매자 당일·새벽배송·반품 지원 확대",
-      "titleEn": "Naver expands same-day, dawn delivery & return centers via NFA and Naver Logix",
-      "outlet": "동아일보",
-      "outletEn": "Dong-A Ilbo",
-      "date": "2026-12-31",
-      "summary": "4분기 N배송 신규 도입 판매자 평균 거래액이 12.5% 늘었으며, 네이버로직스는 내년 말 첫 대형 풀필먼트센터를 시작으로 2030년까지 10여 곳을 구축할 계획이다.",
-      "summaryEn": "New N-Delivery sellers saw GMV rise 12.5% in Q4; Naver Logix plans its first mega hub by late 2027 and 10+ sites by 2030.",
-      "url": "https://www.donga.com/news/Economy/article/all/20261230/135286227/2",
-      "isNew": true
+      "title": "네이버 'N배송 FBN' 출고량별 차등 단가·보관료 개편 1/1 시행",
+      "titleEn": "Naver N-Delivery FBN tiered fulfillment pricing took effect Jan 1",
+      "outlet": "전자신문",
+      "outletEn": "ETNews",
+      "date": "2026-12-06",
+      "summary": "출고비를 월 7만건+(A)~5천건 미만(D) 4구간으로 차등화하고, 15일 무료 보관 후 부피(CBM)·기간별 보관료를 적용해 물류센터 회전율을 끌어올린다.",
+      "summaryEn": "Outbound fees split into 4 volume tiers; storage shifts to CBM and duration after 15 free days to boost center turnover.",
+      "url": "https://www.etnews.com/20261204000210",
+      "isNew": false
     },
     {
       "title": "네이버, 2027년 5월 'N배송 2.0' 출격 예고…새벽배송 마감 자정 연장",
@@ -161,15 +161,15 @@
     }
   ],
   "marketBrief": {
-    "asOf": "국내 12/30 폐장 · 미국 12/31 마감 기준",
-    "asOfEn": "KR close Dec 30 · US close Dec 31, 2026",
-    "summary": "뉴욕 3대 지수 나흘째 하락 마감, 국제 금은 $3,588.90(+1.56%) 반등 · 국내 증시는 1/4(월) 10시 개장",
-    "summaryEn": "US stocks fell for a 4th day to end 2026; COMEX gold rose to $3,588.90 (+1.56%). KRX reopens Mon Jan 4 at 10:00.",
+    "asOf": "주말 휴장 · 국내 12/30 폐장 / 미국 12/31 마감 기준",
+    "asOfEn": "Weekend closed · KR close Dec 30 / US close Dec 31, 2026",
+    "summary": "국내·미국 증시 주말 휴장, 2027년 국내 첫 거래는 1/4(월) 오전 10시 개장 · 금값 1돈(살 때) 675,000원",
+    "summaryEn": "KR/US markets closed for weekend; KRX 2027 first session opens Mon Jan 4 at 10:00. Gold spot ~$3,581/oz.",
     "aiView": {
-      "label": "관망 · 월요일 개장 대기",
+      "label": "관망 · 1/4(월) 개장 수급 확인",
       "labelEn": "Wait & See · Mon Open",
-      "note": "미국채 10년물 5.20%·유가 5.6% 급등이 1/4(월) 국내 개장가에 반영될 수 있어 추격 매수보다 초반 수급 확인이 유리합니다. (참고용 · 투자 권유 아님)",
-      "noteEn": "US 10Y at 5.20% and WTI surge (+5.6%) may weigh on Mon Jan 4 KR open; watch early flows. (Reference only, not financial advice.)"
+      "note": "미국채 10년물 5.20%와 국제유가 급등, 2026 수출 역대 최대(1.19조$) 발표가 월요일 개장가에 동시 반영될 수 있어 초반 변동성 확인이 유리합니다. (참고용 · 투자 권유 아님)",
+      "noteEn": "US 10Y at 5.20%, oil spike, and record KR 2026 exports ($1.19T) may create volatility at Mon open. (Reference only, not financial advice.)"
     },
     "items": [
       {
@@ -216,11 +216,11 @@
         "code": "USDKRW",
         "name": "원/달러",
         "nameEn": "USD/KRW",
-        "value": "1,330.31원",
-        "change": "-0.33%",
-        "delta": "-4.44원",
-        "dir": "down",
-        "date": "1/1 기준"
+        "value": "1,334.80원",
+        "change": "+0.23%",
+        "delta": "+3.00원",
+        "dir": "up",
+        "date": "12/31 수출입은행"
       },
       {
         "code": "KRXGOLD",
@@ -246,46 +246,46 @@
         "code": "XAUUSD",
         "name": "국제 금(COMEX)",
         "nameEn": "COMEX Gold",
-        "value": "$3,588.90",
+        "value": "$3,581.05",
         "change": "+1.56%",
-        "delta": "+$55.30",
+        "delta": "1/2 참고",
         "dir": "up",
-        "date": "12/31 마감"
+        "date": "1/2 오전 참고"
       }
     ]
   },
   "politicsNews": [
     {
-      "title": "이재명 대통령 2027년 신년사…'K-성장' 대전환·양극화 극복 강조",
-      "titleEn": "President Lee's 2027 New Year address focuses on 'K-Growth' and narrowing polarization",
-      "outlet": "연합뉴스",
-      "outletEn": "Yonhap News",
-      "date": "2027-01-01",
-      "summary": "이재명 대통령은 신년사에서 양극화를 구조적 재난으로 규정하고 주거·일자리·서민금융 3대 민생 프로젝트와 AI 기본사회 추진을 제시했다.",
-      "summaryEn": "President Lee described polarization as a structural crisis and pledged three livelihood projects and an AI-enabled society.",
-      "url": "https://www.yna.co.kr/view/AKR20261231137900001",
+      "title": "새해 정치권 '민생' 한목소리…국회는 신년 개점휴업?",
+      "titleEn": "Parties echo 'livelihood' for 2027, yet National Assembly risks New Year gridlock",
+      "outlet": "YTN",
+      "outletEn": "YTN",
+      "date": "2027-01-02",
+      "summary": "김민석 민주당 대표는 '3대 민생 프로젝트·국민배당', 장동혁 국민의힘 대표는 '행동·실천'을 강조했으나 탄핵 정국 대치로 법안 협의는 난항이 예상된다.",
+      "summaryEn": "DP leader Kim stressed livelihood projects while PPP leader Jang urged action, though impeachment deadlock slows legislation.",
+      "url": "https://www.ytn.co.kr/_ln/0101_202701020102463265",
       "isNew": true
     },
     {
-      "title": "조정식 의장 '국회 주도 개헌' · 장동혁 대표 '법치 회복' 엇갈린 신년 구상",
-      "titleEn": "Speaker Cho pushes constitutional reform while PPP's Jang stresses rule of law",
-      "outlet": "파이낸셜뉴스",
-      "outletEn": "Financial News",
+      "title": "이재명 대통령 신년사 양극화 대응 강조…여야 엇갈린 반응",
+      "titleEn": "President Lee highlights polarization in New Year address; rival parties react",
+      "outlet": "SBS뉴스",
+      "outletEn": "SBS News",
       "date": "2027-01-01",
-      "summary": "조정식 국회의장은 87년 체제 40주년을 맞아 개헌과 협치를, 김민석 민주당 대표는 '모두의 성장', 장동혁 국민의힘 대표는 법치 회복을 신년 화두로 내놨다.",
-      "summaryEn": "Speaker Cho highlighted constitutional reform, DP leader Kim stressed shared growth, and PPP leader Jang called for restoring the rule of law.",
-      "url": "https://www.fnnews.com/section/001001000",
+      "summary": "이 대통령이 신년사에서 양극화를 '사회적 재난'으로 규정하며 통합·민생을 강조했고, 여당은 대책 구체화, 야당은 비판 입장을 내놨다.",
+      "summaryEn": "President Lee called polarization a social disaster and stressed unity; DP vowed concrete measures while PPP criticized the address.",
+      "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008919712",
       "isNew": true
     },
     {
-      "title": "2027년부터 달라지는 제도 350건…혼인지원금 100만·프리랜서 원천징수 2.2%",
-      "titleEn": "350 policy changes start in 2027: KRW 1M marriage grant, 2.2% freelancer withholding",
-      "outlet": "중앙일보",
-      "outletEn": "JoongAng Ilbo",
+      "title": "2026년 한국 수출 1조 1,931억 달러 역대 최대…세계 4번째 '수출 1조 클럽'",
+      "titleEn": "Korea's 2026 exports hit record $1.19T, 4th country in '$1T export club'",
+      "outlet": "경향신문",
+      "outletEn": "Kyunghyang Shinmun",
       "date": "2027-01-01",
-      "summary": "새해부터 혼인신고 부부 100만 원 지원, 월세 세액공제 한도 1,400만 원 확대, 프리랜서 원천징수 2.2% 인하, 반차 연 5일 법적 보장 등이 시행된다.",
-      "summaryEn": "New rules include a KRW 1M marriage grant, higher rent tax credits, 2.2% freelancer tax withholding, and statutory half-day leave.",
-      "url": "https://www.joongang.co.kr/newsletter/ainewsbriefing/22068",
+      "summary": "산업통상부 집계 결과 반도체 수출 5,000억 달러 돌파에 힘입어 전년 대비 68.2% 급증했으나, 반도체 쏠림과 올해 환율·금리 변동성이 변수로 꼽힌다.",
+      "summaryEn": "Exports jumped 68.2% YoY on surging semiconductors ($500B+); analysts note sector concentration and rate/FX volatility as key risks.",
+      "url": "https://www.khan.co.kr/article/202701011644001/",
       "isNew": true
     }
   ],
@@ -295,9 +295,9 @@
       "region": "서울 서초구",
       "type": "민영 분양 (1,801세대)",
       "schedule": "특공 1/4 · 1·2순위 1/5~1/7 · 발표 1/13",
-      "dDay": "D-3",
-      "price": "24.48억~48.08억 (84B 34.8억)",
-      "note": "현대건설 시공 대단지, 84㎡ 대표 분양가 주변 시세 대비 낮은 편으로 분석",
+      "dDay": "D-2",
+      "price": "24.48억~48.08억",
+      "note": "현대건설 시공 대단지, 1/4(월) 특공 접수 시작 (모집공고문 최종 확인)",
       "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancListView.do?pageIndex=1"
     },
     {
@@ -305,9 +305,9 @@
       "region": "서울 중구",
       "type": "무순위·잔여 (10세대)",
       "schedule": "접수 1/4~1/5 · 발표 1/8",
-      "dDay": "D-3",
+      "dDay": "D-2",
       "price": "최고 7.48억 (39㎡)",
-      "note": "청약통장 무관 무순위 잔여세대, 2028년 7월 입주 예정 · 전매제한 3년",
+      "note": "청약통장 무관 무순위 잔여세대, 1/4(월) 접수 시작",
       "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancListView.do?pageIndex=1"
     },
     {
@@ -315,7 +315,7 @@
       "region": "서울 영등포구",
       "type": "민영 취소분 (4세대)",
       "schedule": "1·2순위 1/4~1/6 · 발표 1/12",
-      "dDay": "D-3",
+      "dDay": "D-2",
       "price": "18.34억~23.94억",
       "note": "2027년 1월 즉시 입주 가능, GS건설 시공",
       "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancListView.do?pageIndex=1"
@@ -324,10 +324,10 @@
       "name": "시흥거모지구 A-10블록 공공분양(본청약)",
       "region": "경기 시흥시",
       "type": "공공분양 (301세대)",
-      "schedule": "특공 1/4 · 1·2순위 1/5 · 발표 1/15",
-      "dDay": "D-3",
+      "schedule": "특공 1/4 · 1순위 1/5 · 발표 1/15",
+      "dDay": "D-2",
       "price": "4.05억~4.70억",
-      "note": "4억대 공공분양 본청약, 2030년 4월 입주 예정",
+      "note": "4억대 공공분양 본청약, 1/4(월) 특별공급 접수",
       "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancListView.do?pageIndex=1"
     },
     {
@@ -335,9 +335,9 @@
       "region": "경기 구리시",
       "type": "민영 분양 (734세대)",
       "schedule": "특공 1/11 · 1·2순위 1/12~1/13 · 발표 1/19",
-      "dDay": "D-10",
+      "dDay": "D-9",
       "price": "7.95억~9.13억",
-      "note": "하남 인접 구리 갈매역세권, 84㎡ 8억대 · 주변 시세 유사",
+      "note": "하남 인접 구리 갈매역세권, 84㎡ 8억대",
       "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancListView.do?pageIndex=1"
     },
     {
@@ -345,9 +345,9 @@
       "region": "경기 고양시 덕양구",
       "type": "공공분양 (773+284세대)",
       "schedule": "접수 1/25~1/27 · 발표 2/17~2/18",
-      "dDay": "D-24",
+      "dDay": "D-23",
       "price": "5.97억~8.67억",
-      "note": "3기 신도시 창릉 S-2, 지분적립형과 일반 공공분양 동시 일정 (모집공고문 최종 확인)",
+      "note": "3기 신도시 창릉 S-2, 지분적립형과 일반 공공분양 동시 일정",
       "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancListView.do?pageIndex=1"
     }
   ]
